@@ -60,7 +60,7 @@ RESPONSE
 EXAMPLE
 ```json
 {
-    "status": 400
+    "status": 400,
     "message": "Cannot get all ingredients"
 }
 ```
@@ -135,7 +135,7 @@ RESPONSE
 EXAMPLE
 ```json
 {
-    "status": 400
+    "status": 400,
     "message": "Cannot get ingredient detail"
 }
 ```
@@ -154,6 +154,8 @@ Retrieve ingredient detail data from a receipt by using Gemini AI
 | receipt_img | Image | Use receipt image to retrieve data by using Gemini AI |
 
 EXAMPLE
+
+![Receipt](https://github.com/BakingUp/BakingUp-Backend/assets/82791342/3af02e34-920c-4da9-9e73-4a1aab58b9c5)
 
 
 #### Success
@@ -191,7 +193,7 @@ RESPONSE
 EXAMPLE
 ```json
 {
-    "status": 400
+    "status": 400,
     "message": "Cannot get ingredient detail from a receipt"
 }
 ```
