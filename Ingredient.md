@@ -324,3 +324,61 @@ EXAMPLE
 ```
 
 ***
+
+### Edit an ingredient detail
+Edit ingredient detail of an existing ingredient
+
+#### URL
+`PUT /ingredient/editIngredientDetail`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| name | string | Ingredient name |
+| unit | string | Measure unit of ingredient |
+| ingredient_img | image | Ingredient image|
+| days_before_expiration | DateTime | Number of day before expiration date
+
+EXAMPLE
+```json
+{
+   "name": "Dragon fruit",
+   "unit": "kg",
+   "img": "dragon_fruit.jpg" 
+   "days_before_expiration": "2024-04-14T14:34:51.043Z",   
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status |
+| message | string| Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "message": "Successfully edit an ingredient detail"
+}
+```
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot edit an ingredient detail"
+}
+```
+
+***
