@@ -9,7 +9,7 @@ Retrieve all ingredient data
 
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
-| user_id | int | Id of the specific user to retrieve information |
+| user_id | string | Id of the specific user to retrieve information |
 
 EXAMPLE
 ```json
