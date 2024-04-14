@@ -197,3 +197,67 @@ EXAMPLE
 ```
 
 ***
+
+### Add new ingredients
+Add a new ingredient or many new ingredients
+
+#### URL
+`POST /ingredient/addIngredients`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| ingredients | Object[] | Ingredients data |
+
+EXAMPLE
+```json
+{
+   "ingredients": [
+      {
+         "ingredient_name": "Dragon Fruit",
+         "brand": "",
+         "quantity": 1,
+         "unit": "kg",
+         "price": 50,
+         "supplier": "",
+         "expiration_date": "2024-04-14T14:34:51.043Z",
+         "day_before_expire": "2024-04-09T00:00:00.000Z",
+         "note": "",
+      },
+   ]
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status |
+| message | string| Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "message": "Successfully create new ingredients"
+}
+```
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot create new ingredients"
+}
+```
+
+***
