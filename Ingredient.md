@@ -141,3 +141,59 @@ EXAMPLE
 ```
 
 ***
+
+### Get ingredient detail from a receipt
+Retrieve ingredient detail data from a receipt by using Gemini AI
+
+#### URL
+`GET /ingredient/getIngredientDetailByReceipt`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| receipt_img | Image | Use receipt image to retrieve data by using Gemini AI |
+
+EXAMPLE
+
+
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status |
+| ingredients | Object[] | Ingredient data |
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "ingredients": [
+      {
+         "name": "Dragon Fruit",
+         "price": "3.99",
+         "quantity": "1"
+      }
+   ]
+}
+```
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400
+    "message": "Cannot get ingredient detail from a receipt"
+}
+```
+
+***
