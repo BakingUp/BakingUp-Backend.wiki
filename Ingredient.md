@@ -66,3 +66,78 @@ EXAMPLE
 ```
 
 ***
+
+### Get ingredient detail
+Retrieve ingredient detail data
+
+#### URL
+`GET /ingredient/getIngredientDetail`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| ingredient_id | string | Id of the specific ingredient to retrieve information |
+
+EXAMPLE
+```json
+{
+    "ingredient_id": "xafqwtafasfdaf32514asd2"
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status |
+| ingredient_name | string | Ingredient name |
+| ingredient_quantity | string | Ingredient quantity |
+| stock_amount | int | Stock amount |
+| ingredient_url | string | Ingredient image url |
+| stocks | Object[] | Stocks data |
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "ingredient_name": "All-purpose flour",
+   "ingredient_quantity": "1.4 kg",
+   "stock_amount": 2,
+   "ingredient_url": "1.1.1.1/img/123456.jpg",
+   "stocks": [
+      {
+         "stock_name": "F1",
+         "price": "37/kg",
+         "quantity": "1 kg",
+         "expiration_date": "29/03/2024",
+         "expiration_status": "red"
+      },
+      {
+         "stock_name": "F2",
+         "price": "33/kg",
+         "quantity": "1.9 kg",
+         "expiration_date": "29/03/2024"
+         "expiration_status": "green"
+      }
+   ]
+}
+```
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400
+    "message": "Cannot get ingredient detail"
+}
+```
+
+***
