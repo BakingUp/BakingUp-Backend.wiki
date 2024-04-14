@@ -1,4 +1,4 @@
-This path goes under `/auth/***`
+This path goes under `/user/***`
 # Profile page
 
 ### Edit user info
