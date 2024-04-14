@@ -217,6 +217,7 @@ EXAMPLE
    "ingredients": [
       {
          "ingredient_name": "Dragon Fruit",
+         "img": "dragon_fruit.jpg",
          "brand": "",
          "quantity": 1,
          "unit": "kg",
