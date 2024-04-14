@@ -5,7 +5,7 @@ This path goes under `/user/***`
 Edit the authenticated user's information
 
 #### URL
-`PUT /auth/editUserInfo`
+`PUT /user/editUserInfo`
 #### REQUEST BODY
 
 | Parameter | Type | Description |
