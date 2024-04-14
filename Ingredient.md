@@ -336,7 +336,7 @@ Edit ingredient detail of an existing ingredient
 |-----------|:-------:|:--------------------------------------------------:|
 | name | string | Ingredient name |
 | unit | string | Measure unit of ingredient |
-| ingredient_img | image | Ingredient image|
+| img | image | Ingredient image|
 | days_before_expiration | DateTime | Number of day before expiration date
 
 EXAMPLE
@@ -453,6 +453,7 @@ Delete existing ingredient
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
 | ingredient_id | string | Ingredient’s Id |
+
 EXAMPLE
 ```json
 {
