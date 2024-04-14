@@ -261,3 +261,63 @@ EXAMPLE
 ```
 
 ***
+
+### Add a new ingredient batch
+Add a new ingredient batch inside the ingredient
+
+#### URL
+`POST /ingredient/addIngredientBatch`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| batch_name | string | Stock name of the ingredient |
+| price | double | Price of the ingredient stock |
+| quantity | double | Quantity of the ingredient stock |
+| expiration_date | DateTime | Expiration date of the ingredient stock
+
+EXAMPLE
+```json
+{
+   "batch_name": "F1",
+   "price": 50,
+   "quantity": 1,
+   "expiration_date": "2024-04-14T14:34:51.043Z",
+   
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status |
+| message | string| Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "message": "Successfully create a new ingredient batch",
+
+}
+```
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot create a new ingredient batch"
+}
+```
+
+***
