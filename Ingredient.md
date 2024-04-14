@@ -382,3 +382,64 @@ EXAMPLE
 ```
 
 ***
+
+### Edit an ingredient batch
+Edit an ingredient detail batch of an existing ingredient batch
+
+#### URL
+`PUT /ingredient/editIngredientBatch`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| brand | string | Ingredient’s brand |
+| quantity | double | Ingredient’s quantity |
+| price | double | Ingredient’s price|
+| supplier | string | Supplier from whom the user purchased ingredients.|
+| expiration_date | DateTime | Ingredient’s expiration date|
+
+EXAMPLE
+```json
+{
+   "brand": "Lotus",
+   "quantity": 2.1,
+   "price": 50.2, 
+   "supplier": "",   
+   "expiration_date": "2024-04-14T14:34:51.043Z"
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status |
+| message | string| Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "message": "Successfully edit an ingredient batch"
+}
+```
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot edit an ingredient batch"
+}
+```
+
+***
+
