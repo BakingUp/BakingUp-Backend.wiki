@@ -443,3 +443,53 @@ EXAMPLE
 
 ***
 
+### Delete an ingredient
+Delete existing ingredient 
+
+#### URL
+`DELETE /ingredient/deleteIngredient`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| ingredient_id | string | Ingredient’s Id |
+EXAMPLE
+```json
+{
+   "ingredient_id": "xafqwtafasfdaf32514asd2",
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status |
+| message | string| Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "message": "Successfully delete an ingredient"
+}
+```
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot delete an ingredient"
+}
+```
+
+***
