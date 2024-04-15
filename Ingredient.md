@@ -334,6 +334,7 @@ Edit ingredient detail of an existing ingredient
 
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
+| ingredient_id | string | Ingredient Id |
 | name | string | Ingredient name |
 | unit | string | Measure unit of ingredient |
 | img | image | Ingredient image|
@@ -342,6 +343,7 @@ Edit ingredient detail of an existing ingredient
 EXAMPLE
 ```json
 {
+   "ingredient_id": "xafqwtafasfdaf32514asd2",
    "name": "Dragon fruit",
    "unit": "kg",
    "img": "dragon_fruit.jpg" 
@@ -392,6 +394,7 @@ Edit an ingredient detail batch of an existing ingredient batch
 
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
+| ingredient_id | string | Ingredient Id |
 | brand | string | Ingredient’s brand |
 | quantity | double | Ingredient’s quantity |
 | price | double | Ingredient’s price|
@@ -401,6 +404,7 @@ Edit an ingredient detail batch of an existing ingredient batch
 EXAMPLE
 ```json
 {
+   "ingredient_id": "xafqwtafasfdaf32514asd2",
    "brand": "Lotus",
    "quantity": 2.1,
    "price": 50.2, 
