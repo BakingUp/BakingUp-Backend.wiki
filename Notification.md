@@ -58,3 +58,65 @@ EXAMPLE
 ```
 
 ***
+
+### Create a new notification
+Create a new notification
+
+#### URL
+`POST /noti/createNotification`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| user_id | string | User id |
+| title | string | Title of the notification |
+| message | string | Message that shows content of the notification |
+| created_at | dateTime | TimeStamp when the notification is created |
+| is_read | boolean | Status to show whether the notification is read or not |
+
+EXAMPLE
+```json
+{
+   "user_id": "xafqwtafasfdaf32514asd2",
+   "title": "Expiration date approaching",
+   "message": "Your flour batch F1 will expire in 2 days!",
+   "created_at": "2024-04-16T01:34:00.000Z",
+   "is_read": false
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | String| Message that shows the result of the request |
+
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "message": "Successfully add a new notification."
+}
+```
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot add a new notification."
+}
+```
+
+***
