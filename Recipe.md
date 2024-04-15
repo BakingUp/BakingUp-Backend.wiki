@@ -14,7 +14,7 @@ Get all existing recipes of the bakery store
 EXAMPLE
 ```json
 {
-   "user_id": "xafqwtafasfdaf32514asd2",
+   "user_id": "xafqwtafasfdaf32514asd2"
 }
 ```
 #### Success
@@ -72,7 +72,7 @@ Get specific existing recipe detail
 EXAMPLE
 ```json
 {
-   "recipe_id": "xafqwtafasfdaf32514asd2",
+   "recipe_id": "xafqwtafasfdaf32514asd2"
 }
 ```
 #### Success
@@ -110,7 +110,7 @@ EXAMPLE
          "ingredient": "butter",
          "ingredient_url": "1.1.1.1/img/butter.jpeg",
          "ingredient_quantity": "227 g",
-         "ingredient_price": 80,
+         "ingredient_price": 80
       }
    ],
    "instruction_url": "1.1.1.1/img/123457.jpg",
@@ -177,7 +177,7 @@ EXAMPLE
          "ingredient": "butter",
          "ingredient_img": "image",
          "ingredient_quantity": "227 g",
-         "ingredient_price": 80,
+         "ingredient_price": 80
       }
    ],
    "instruction_img": "image",
@@ -255,7 +255,7 @@ EXAMPLE
    "recipe_name": "Butter Chocolate cookies",
    "recipe_img": "image.jpg",
    "total_time": "2000-01-01T01:34:00.000Z",
-   "serving": 40,
+   "serving": 40
 }
 ```
 #### Success
@@ -494,7 +494,7 @@ Delete the existing recipe
 EXAMPLE
 ```json
 {
-   "recipe_id": "xafqwtafasfdaf32514asd2",
+   "recipe_id": "xafqwtafasfdaf32514asd2"
 }
 ```
 #### Success
