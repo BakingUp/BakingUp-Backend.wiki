@@ -479,3 +479,56 @@ EXAMPLE
 ```
 
 ***
+
+### Delete recipe
+Delete the existing recipe
+
+#### URL
+`DELETE /recipe/deleteRecipe`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| recipe_id | string | Recipe id |
+
+EXAMPLE
+```json
+{
+   "recipe_id": "xafqwtafasfdaf32514asd2",
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 200,
+    "message": "Successfully deleted a recipe"
+}
+```
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot delete a recipe"
+}
+```
+
+***
