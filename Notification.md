@@ -174,3 +174,57 @@ EXAMPLE
 ```
 
 ***
+
+### Read a notification
+Read a notification message
+
+#### URL
+`PUT /noti/readNoti`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| noti_id | string | Notification id |
+
+EXAMPLE
+```json
+{
+   "noti_id": "xafqwtafasfdaf32514asd2"
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | String| Message that shows the result of the request |
+
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "message": "Successfully update the read status of the notification."
+}
+```
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot update the read status of the notification."
+}
+```
+
+***
