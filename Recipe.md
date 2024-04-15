@@ -113,7 +113,7 @@ EXAMPLE
       }
    ],
    "instruction_url": "1.1.1.1/img/123457.jpg",
-   "ingredient_steps": [
+   "instruction_steps": [
       "Preheat oven to 350°F. Line a large baking sheet with parchment paper.",
       "In a large bowl using a hand mixer on medium speed, cream together the butter and sugar until light and fluffy.",
       "Add the egg yolks and vanilla. Mix until combined.",
@@ -179,7 +179,7 @@ EXAMPLE
       }
    ],
    "instruction_img": "image",
-   "ingredient_steps": [
+   "instruction_steps": [
       "Preheat oven to 350°F. Line a large baking sheet with parchment paper.",
       "In a large bowl using a hand mixer on medium speed, cream together the butter and sugar until light and fluffy.",
       "Add the egg yolks and vanilla. Mix until combined.",
