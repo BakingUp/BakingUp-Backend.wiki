@@ -355,3 +355,67 @@ EXAMPLE
 ```
 
 ***
+
+### Edit recipe instructions
+Edit the existing recipe instructions.
+
+#### URL
+`PUT /recipe/editRecipeInstructions`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| recipe_id | string | Recipe id |
+| instruction_img | image | Recipe instruction image |
+| recipe_instructions | String[] | Recipe instructions |
+
+
+EXAMPLE
+```json
+{
+   "recipe_id": "xafqwtafasfdaf32514asd2",
+   "instruction_img": "image.jpg",
+   "recipe_instructions": [
+      "Preheat oven to 350°F. Line a large baking sheet with parchment paper.",
+      "In a large bowl using a hand mixer on medium speed, cream together the butter and sugar until light and fluffy.",
+      "Add the egg yolks and vanilla. Mix until combined.",
+      "In a separate bowl whisk together the flour and salt.",
+      "Slowly add the flour mixture to the butter mixture. Mix on low until combined, scraping down the sides of the bowl as needed."
+   ]
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 200,
+    "message": "Successfully edit the recipe instructions"
+}
+```
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot edit the recipe instructions"
+}
+```
+
+***
