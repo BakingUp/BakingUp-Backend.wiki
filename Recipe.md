@@ -539,17 +539,22 @@ Scale the serving amount of the recipe
 
 #### URL
 `GET /recipe/scaleRecipe`
-#### REQUEST QUERY
+
+#### REQUEST BODY
 
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
 | recipe_id | string | Recipe id |
-| serving | int | Serving amount of the recipe |
+| servings | int | Serving amount of the recipe |
 
 EXAMPLE
+```json
+{
+    "recipe_id": "xafqwtafasfdaf32514asd2",
+    "servings": 72
+}
 ```
-“***/recipe/scaleRecipe?recipe_id=xafqwtafasfdaf32514asd2&serving=72”
-```
+
 #### Success
 `200` (OK)
 
