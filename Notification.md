@@ -63,7 +63,7 @@ EXAMPLE
 Create a new notification
 
 #### URL
-`POST /noti/createNotification`
+`POST /noti/createNoti`
 #### REQUEST BODY
 
 | Parameter | Type | Description |
