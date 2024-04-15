@@ -419,3 +419,63 @@ EXAMPLE
 ```
 
 ***
+
+### Edit recipe cost and price
+Edit cost and price of the existing recipe.
+
+#### URL
+`PUT /recipe/editRecipeCostPrice`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| recipe_id | string | Recipe id |
+| hidden_cost | double | Hidden cost percentage |
+| labor_cost | double | labor cost in baht per hour |
+| profit_margin | double | Profit margin percentage |
+
+
+EXAMPLE
+```json
+{
+   "recipe_id": "xafqwtafasfdaf32514asd2",
+   "hidden_cost": 10,
+   "labor_cost": 150,
+   "profit_margin": 30
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 200,
+    "message": "Successfully edit the recipe cost and price"
+}
+```
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot edit the recipe cost and price"
+}
+```
+
+***
