@@ -109,7 +109,8 @@ EXAMPLE
       {
          "ingredient": "butter",
          "ingredient_url": "1.1.1.1/img/butter.jpeg",
-         "ingredient_quantity": "227 g"
+         "ingredient_quantity": "227 g",
+         “ingredient_price”: 80,
       }
    ],
    "instruction_url": "1.1.1.1/img/123457.jpg",
@@ -175,7 +176,8 @@ EXAMPLE
       {
          "ingredient": "butter",
          "ingredient_img": "image",
-         "ingredient_quantity": "227 g"
+         "ingredient_quantity": "227 g",
+         “ingredient_price”: 80,
       }
    ],
    "instruction_img": "image",
