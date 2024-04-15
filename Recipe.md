@@ -143,3 +143,90 @@ EXAMPLE
 ```
 
 ***
+
+### Add new recipe
+Add a new recipe of bakery store
+#### URL
+`POST /recipe/addNewRecipe`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| recipe_name | string | Recipe name |
+| recipe_img | image | Recipe image url |
+| total_time | string | Recipe total time |
+| servings | int | Recipe servings |
+| recipe_ingredients | Object[] | Recipe ingredient data |
+| instruction_img | image | Instruction image url |
+| instruction_steps | String[] | Instruction steps |
+| hidden_cost | double | Hidden cost percentage |
+| labor_cost | double | labor cost in baht per hour |
+| profit_margin | double | Profit margin percentage |
+
+EXAMPLE
+
+```json
+{
+   "recipe_name": "Butter Cookies",
+   "recipe_img": "image",
+   "total_time": "1 hr 40 mins",
+   "servings": 36,
+    "recipe_ingredients": [
+      {
+         "ingredient": "butter",
+         "ingredient_img": "image",
+         "ingredient_quantity": "227 g"
+      }
+   ],
+   "instruction_img": "image",
+   "ingredient_steps": [
+      "Preheat oven to 350°F. Line a large baking sheet with parchment paper.",
+      "In a large bowl using a hand mixer on medium speed, cream together the butter and sugar until light and fluffy.",
+      "Add the egg yolks and vanilla. Mix until combined.",
+      "In a separate bowl whisk together the flour and salt.",
+      "Slowly add the flour mixture to the butter mixture. Mix on low until combined, scraping down the sides of the bowl as needed."
+   ],
+   "hidden_cost": 10,
+   "labor_cost": 150,
+   "profit_margin": 30
+}
+```
+
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+
+EXAMPLE
+```json
+{
+    "status": 200,
+    "message": "Successfully add a new recipe"
+}
+```
+
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+
+```json
+{
+    "status": 400,
+    "message": "Cannot add a new recipe"
+}
+```
+
+***
