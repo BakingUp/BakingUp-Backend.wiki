@@ -153,7 +153,7 @@ Add a new recipe of bakery store
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
 | recipe_name | string | Recipe name |
-| recipe_img | image | Recipe image url |
+| recipe_img | Image | Recipe image |
 | total_time | string | Recipe total time |
 | servings | int | Recipe servings |
 | recipe_ingredients | Object[] | Recipe ingredient data |
