@@ -532,3 +532,89 @@ EXAMPLE
 ```
 
 ***
+
+### Scale recipe
+Scale the serving amount of the recipe
+
+#### URL
+`GET /recipe/scaleRecipe`
+#### REQUEST QUERY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| recipe_id | string | Recipe id |
+| serving | int | Serving amount of the recipe |
+
+EXAMPLE
+```
+“***/recipe/scaleRecipe?recipe_id=xafqwtafasfdaf32514asd2&serving=72”
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| recipe_name | string | Recipe name |
+| recipe_img | image | Recipe image |
+| total_time | string | Recipe total time |
+| servings | int | Recipe servings |
+| recipe_ingredients | Object[] | Recipe ingredient data |
+| instruction_img | image | Instruction image url |
+| instruction_steps | String[] | Instruction steps |
+| hidden_cost | double | Hidden cost percentage |
+| labor_cost | double | labor cost in baht per hour |
+| profit_margin | double | Profit margin percentage |
+
+
+EXAMPLE
+```json
+{
+   "status":200,
+   "recipe_name":"Butter Cookies",
+   "recipe_url":"1.1.1.1/img/123456.jpg",
+   "total_time":"3 hr 20 mins",
+   "servings":72,
+   "stars":4,
+   "num_of_order":10,
+   "recipe_ingredients":[
+      {
+         "ingredient":"butter",
+         "ingredient_url":"1.1.1.1/img/butter.jpeg",
+         "ingredient_quantity":"454 g",
+         "ingredient_price":160
+      }
+   ],
+   "instruction_url":"1.1.1.1/img/123457.jpg",
+   "instruction_steps":[
+      "Preheat oven to 350°F. Line a large baking sheet with parchment paper.",
+      "In a large bowl using a hand mixer on medium speed, cream together the butter and sugar until light and fluffy.",
+      "Add the egg yolks and vanilla. Mix until combined.",
+      "In a separate bowl whisk together the flour and salt.",
+      "Slowly add the flour mixture to the butter mixture. Mix on low until combined, scraping down the sides of the bowl as needed."
+   ],
+   "hidden_cost":10,
+   "labor_cost":150,
+   "profit_margin":30
+}
+```
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Scaling the recipe failed due to an unexpected issue."
+}
+```
+
+***
