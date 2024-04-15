@@ -577,32 +577,32 @@ RESPONSE
 EXAMPLE
 ```json
 {
-   "status":200,
-   "recipe_name":"Butter Cookies",
-   "recipe_url":"1.1.1.1/img/123456.jpg",
-   "total_time":"3 hr 20 mins",
-   "servings":72,
-   "stars":4,
-   "num_of_order":10,
-   "recipe_ingredients":[
+   "status": 200,
+   "recipe_name": "Butter Cookies",
+   "recipe_url": "1.1.1.1/img/123456.jpg",
+   "total_time": "3 hr 20 mins",
+   "servings": 72,
+   "stars": 4,
+   "num_of_order": 10,
+   "recipe_ingredients": [
       {
-         "ingredient":"butter",
-         "ingredient_url":"1.1.1.1/img/butter.jpeg",
-         "ingredient_quantity":"454 g",
-         "ingredient_price":160
+         "ingredient": "butter",
+         "ingredient_url": "1.1.1.1/img/butter.jpeg",
+         "ingredient_quantity": "454 g",
+         "ingredient_price": 160
       }
    ],
-   "instruction_url":"1.1.1.1/img/123457.jpg",
-   "instruction_steps":[
+   "instruction_url": "1.1.1.1/img/123457.jpg",
+   "instruction_steps": [
       "Preheat oven to 350°F. Line a large baking sheet with parchment paper.",
       "In a large bowl using a hand mixer on medium speed, cream together the butter and sugar until light and fluffy.",
       "Add the egg yolks and vanilla. Mix until combined.",
       "In a separate bowl whisk together the flour and salt.",
       "Slowly add the flour mixture to the butter mixture. Mix on low until combined, scraping down the sides of the bowl as needed."
    ],
-   "hidden_cost":10,
-   "labor_cost":150,
-   "profit_margin":30
+   "hidden_cost": 10,
+   "labor_cost": 150,
+   "profit_margin": 30
 }
 ```
 
