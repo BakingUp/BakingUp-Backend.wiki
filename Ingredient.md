@@ -552,3 +552,64 @@ EXAMPLE
 ```
 
 ***
+
+### Edit recipe detail
+Edit existing recipe detail
+
+#### URL
+`PUT /recipe/editRecipeDetail`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| recipe_id | string | Recipe id |
+| recipe_name | string | Recipe name |
+| recipe_img | image | Recipe image |
+| total_time | time | Total time for process the bakery follow by recipe |
+| serving | int | Recipe’s serving number |
+
+EXAMPLE
+```json
+{
+   "recipe_id": "xafqwtafasfdaf32514asd2",
+   "recipe_name": "Butter Chocolate cookies",
+   "recipe_img": "image.jpg",
+   "total_time": "2000-01-01T01:34:00.000Z",
+   "serving": 40,
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 200,
+    "message": "Successfully edit the recipe detail"
+}
+```
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot edit the recipe detail"
+}
+```
+
+***
