@@ -10,7 +10,8 @@ Get all existing recipes of the bakery store
 
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
-| user_id | string | Ingredient’s Id |
+| user_id | string | Ingredient Id |
+
 EXAMPLE
 ```json
 {
