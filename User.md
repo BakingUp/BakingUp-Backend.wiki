@@ -10,6 +10,7 @@ Edit the authenticated user's information
 
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
+| user_id | string | User id |
 | first_name | string | User’s first name |
 | last_name | string | User’s last name |
 | tel | string | User’s telephone number |
@@ -18,6 +19,7 @@ Edit the authenticated user's information
 EXAMPLE
 ```json
 {
+    "user_id": "xafqwtafasfdaf32514asd2",
     "first_name": "John",
     "last_name": "Doe",
     "tel": "0123456789",
