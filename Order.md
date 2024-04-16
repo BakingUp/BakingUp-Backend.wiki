@@ -77,3 +77,120 @@ EXAMPLE
 ```
 
 ***
+
+### Get an order detail
+Get an order detail of the specified order 
+
+#### URL
+`GET /order/getOrderDetail`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| order_id | string | User id |
+
+EXAMPLE
+```json
+{
+   "order_id": "xafqwtafasfdaf32514asd2"
+}
+```
+#### Success in-store order
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| order_status | enum | Order status |
+| order_platform | enum | Order platform |
+| order_date | string | Order date |
+| order_type | enum | Order type |
+| order_customer_name | string | Order’s customer name|
+| order_stocks | Object[] | Stocks of a order|
+| total | double | Total price|
+| profit | double | Order profit|
+
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "order_status": "Success",
+   "order_platform": "Store",
+   "order_date": "11/02/2024",
+   "order_type": "Personal",
+   "order_customer_name": "Orathai",
+   "order_stocks": [
+      {
+         "name": "Butter Cookies",
+         "quantity": 2,
+         "stock_price": 125
+      }
+   ],
+   "total": 250,
+   "profit": 75
+}
+```
+
+#### Success pre-order
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| customer_name | string | Customer name |
+| phone_number | string | Customer phone number |
+| order_platform | string | Order platform |
+| order_date | DateTime | Order date |
+| order_type | enum | Type of order |
+| pick_up_date_time | DateTime | Pick-up Date and Time |
+| pick_up_method | enum | Pick-up method
+| order_taken_by | string | The name of someone who takes the order |
+| order_stocks | Object[] | Stocks data
+| total | double | Total price |
+| profit | double | Order profit |
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "customer_name": "Alice M",
+   "phone_number": "0812348392",
+   "order_platform": "Facebook page",
+   "order_date": "2024-04-16T01:34:00.000Z",
+   "order_type": "Personal",
+   "pick_up_date_time": "2024-04-19T01:34:00.000Z",
+   "pick_up_method": "Personal",
+   "order_taken_by": "Orathia J",
+   "order_stocks": [
+      {
+         "name": "Butter Cookies",
+         "quantity": 2,
+         "stock_price": 125
+      }
+   ],
+   "total": 250,
+   "profit": 75
+}
+```
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot get an order."
+}
+```
+
+***
