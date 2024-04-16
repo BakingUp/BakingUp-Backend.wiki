@@ -154,6 +154,7 @@ Add a new recipe of bakery store
 
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
+| user_id | string | User ID |
 | recipe_name | string | Recipe name |
 | recipe_img | Image | Recipe image |
 | total_time | string | Recipe total time |
@@ -169,6 +170,7 @@ EXAMPLE
 
 ```json
 {
+   "user_id": "xafqwtafasfdaf32514asd2",
    "recipe_name": "Butter Cookies",
    "recipe_img": "image",
    "total_time": "1 hr 40 mins",
