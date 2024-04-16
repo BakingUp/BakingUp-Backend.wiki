@@ -312,3 +312,57 @@ EXAMPLE
 ```
 
 ***
+
+### Delete an order
+Delete an existing order
+
+#### URL
+`DELETE /order/deleteOrder`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| order_id | string | Order id |
+
+EXAMPLE
+```json
+{
+    "order_id": "xafqwtafasfdaf32514asd2"
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "message": "Successfully delete an order."
+}
+```
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot delete an order."
+}
+```
+
+***
