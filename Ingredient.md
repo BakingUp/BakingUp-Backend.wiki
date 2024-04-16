@@ -209,11 +209,13 @@ Add a new ingredient or many new ingredients
 
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
+| user_id | string | User id |
 | ingredients | Object[] | Ingredients data |
 
 EXAMPLE
 ```json
 {
+   "user_id": "xafqwtafasfdaf32514asd2",
    "ingredients": [
       {
          "ingredient_name": "Dragon Fruit",
@@ -274,6 +276,7 @@ Add a new ingredient batch inside the ingredient
 
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
+| ingredient_id | string | Ingredient ID |
 | batch_name | string | Stock name of the ingredient |
 | price | double | Price of the ingredient stock |
 | quantity | double | Quantity of the ingredient stock |
@@ -282,11 +285,11 @@ Add a new ingredient batch inside the ingredient
 EXAMPLE
 ```json
 {
+   "ingredient_id": "xafqwtafasfdaf32514asd2",
    "batch_name": "F1",
    "price": 50,
    "quantity": 1,
    "expiration_date": "2024-04-14T14:34:51.043Z",
-   
 }
 ```
 #### Success
