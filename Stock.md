@@ -130,3 +130,68 @@ EXAMPLE
 ```
 
 ***
+
+### Edit a stock
+Edit an existing stock 
+
+#### URL
+`PUT /stock/editStock`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| recipe_id | string | Recipe id |
+| stock_name | string | Stock name |
+| stock_img | image | Stock image |
+| quantity | int | Stock quantity |
+| LST | int | Low stock threshold of a stock |
+| selling_price | ing | Selling price of a stock |
+| sell_by_date | Datetime | A stock can be sold until a specified date. |
+
+EXAMPLE
+```json
+{
+   "recipe_id": "xafqwtafasfdaf32514asd2"
+   "stock_name": "Butter cookies",
+   "stock_img": "image",
+   "quantity": 30,
+   "LST": 3,
+   "selling_price": 50,
+   "sell_by_date": "2024-04-16T01:34:00.000Z"
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "message": "Successfully edit a stock."
+}
+```
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot edit a stock."
+}
+```
+***
