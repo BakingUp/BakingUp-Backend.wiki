@@ -39,21 +39,18 @@ EXAMPLE
          "order_date": "16/04/2024 01:34 AM",
          "pick_up_date": "16/04/2024 01:54 AM",
          "order_status": "Success",
-         "is_preorder": true,
        },
    {
          "order_id": "xafqwtafasfdaf32514asd2",
          "total": 150,
          "date": "16/04/2024 01:34 AM",
          "order_status": "Process",
-         "is_preorder": false,
        },
    {
          "order_id": "xafqwtafasfdaf32514asd2",
          "total": 150,
          "date": "16/04/2024 01:34 AM",
          "order_status": "Canceled",
-         "is_preorder": false,
        }
    ]
 }
