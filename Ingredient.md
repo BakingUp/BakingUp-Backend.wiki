@@ -112,7 +112,7 @@ EXAMPLE
    "stocks": [
       {
          "stock_id": "xafqwtafasfdaf32514ade3",
-         "stock_name": "F1",
+         "stock_url": "1.1.1.1/img/123456.jpg",
          "price": "37/kg",
          "quantity": "1 kg",
          "expiration_date": "29/03/2024",
@@ -120,7 +120,7 @@ EXAMPLE
       },
       {
          "stock_id": "xafqwtafasfdaf32514ade4",
-         "stock_name": "F2",
+         "stock_url": "1.1.1.1/img/123456.jpg",
          "price": "33/kg",
          "quantity": "1.9 kg",
          "expiration_date": "29/03/2024"
@@ -362,19 +362,23 @@ Add a new ingredient batch inside the ingredient
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
 | ingredient_id | string | Ingredient ID |
-| batch_name | string | Stock name of the ingredient |
 | price | double | Price of the ingredient stock |
 | quantity | double | Quantity of the ingredient stock |
-| expiration_date | DateTime | Expiration date of the ingredient stock
+| expiration_date | DateTime | Expiration date of the ingredient stock |
+| brand | string | Brand of a ingredient batch |
+| supplier | string | Supplier of a ingredient batch |
+| note | string | Note |
 
 EXAMPLE
 ```json
 {
    "ingredient_id": "xafqwtafasfdaf32514asd2",
-   "batch_name": "F1",
    "price": 50,
    "quantity": 1,
    "expiration_date": "2024-04-14T14:34:51.043Z",
+   "brand": "abc",
+   "supplier": "macxo",
+   "note": "",
 }
 ```
 #### Success
