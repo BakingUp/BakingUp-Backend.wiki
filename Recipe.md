@@ -160,15 +160,17 @@ Add a new recipe of bakery store
 | total_time | string | Recipe total time |
 | servings | int | Recipe servings |
 | recipe_ingredients | Object[] | Recipe ingredient data |
-| instruction_img | image | Instruction image url |
-| instruction_steps | String[] | Instruction steps |
+| instruction_img | image[] | Instruction image |
+| eng_instruction_steps | String[] | Instruction steps |
+| thai_instruction_steps | String[] | Instruction steps |
 
 EXAMPLE
 
 ```json
 {
    "user_id": "xafqwtafasfdaf32514asd2",
-   "recipe_name": "Butter Cookies",
+   "recipe_eng_name": "Butter Cookies",
+   "recipe_thai_name": "คุกกี้เนย",
    "recipe_img": "image",
    "total_time": "1 hr 40 mins",
    "servings": 36,
@@ -180,14 +182,23 @@ EXAMPLE
          "ingredient_price": 80
       }
    ],
-   "instruction_img": "image",
-   "instruction_steps": [
+   "instruction_img": [
+      "image1",
+      "image2",
+   ],
+   "eng_instruction_steps": [
       "Preheat oven to 350°F. Line a large baking sheet with parchment paper.",
       "In a large bowl using a hand mixer on medium speed, cream together the butter and sugar until light and fluffy.",
       "Add the egg yolks and vanilla. Mix until combined.",
       "In a separate bowl whisk together the flour and salt.",
       "Slowly add the flour mixture to the butter mixture. Mix on low until combined, scraping down the sides of the bowl as needed."
-   ]
+   ],
+   "thai_instruction_steps": [
+      "ใส่เนยลงอ่างผสม ตีเนยประมาณ 3-4 นาที จนขึ้นฟู",
+      "ใส่น้ำตาลไอซิ่ง ตีผสมประมาณ 2 นาที ใส่ไข่ลงไป ตีผสมประมาณ 2 นาที พักไว้",
+      "ผสมแป้งกับนมผง ร่อนแป้งลงในชาม แบ่งแป้งลงผสมในส่วนผสมเนย ประมาณ 2-3 ครั้ง แบ่งแป้งออกมาแล้วผสมสีตามชอบเพื่อบีบเป็นเกสรดอกไม้",
+      "บีบคุกกี้เป็นรูปดอกไม้ บีบเกสรลงตรงกลางคุกกี้ดอกไม้ให้สวยงาม นำเข้าอบที่อุณหภูมิ 160 องศาเซลเซียส ประมาณ 15 นาที ใช้ไฟบน-ล่าง ถ้าอยากให้คุกกี้กรอบมากขึ้นและเก็บได้นานให้นำอบครั้งที่ 2 เพื่อไล่ความชื้น อบที่อุณหภูมิ 80 องศาเซลเซียส ประมาณ 10 นาที"
+   ],
 }
 ```
 
@@ -208,7 +219,6 @@ EXAMPLE
     "message": "Successfully add a new recipe"
 }
 ```
-
 
 #### Fail
 `400` (Bad request)
