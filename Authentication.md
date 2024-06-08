@@ -14,6 +14,7 @@ This path goes under `/auth/***`
 | last_name |  string | Last name of the user |
 | tel |  string | Telephone number of the user |
 | store_name |  string | Store name |
+| device_token | string | device token |
 
 EXAMPLE
 ```json
@@ -22,7 +23,8 @@ EXAMPLE
     "first_name": "John",
     "last_name": "Doe",
     "tel": "0123456789",
-    "store_name": "CS Bakery"
+    "store_name": "CS Bakery",
+    "device_token": "xafqwtafasfdaf32514sde"
 }
 ```
 #### Success
