@@ -74,23 +74,17 @@ Add a new stock that was made from a recipe
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
 | user_id | string | User id |
-| stock_name | string | Stock name |
-| stock_img | image | Stock image |
-| quantity | int | Stock quantity |
 | LST | int | Low stock threshold of a stock |
-| selling_price | ing | Selling price of a stock |
 | sell_by_date | Datetime | A stock can be sold until a specified date. |
+| stock_less_than | int | If the stock amount less than specified, system will notify to the user |
 
 EXAMPLE
 ```json
 {
-   "user_id": "xafqwtafasfdaf32514asd2"
-   "stock_name": "Butter cookies",
-   "stock_img": "image",
-   "quantity": 30,
+   "user_id": "xafqwtafasfdaf32514asd2",
    "LST": 3,
-   "selling_price": 50,
-   "sell_by_date": "2024-04-16T01:34:00.000Z"
+   "sell_by_date": "2024-04-16T01:34:00.000Z",
+   "stock_less_than": 3
 
 }
 ```
@@ -141,23 +135,17 @@ Edit an existing stock
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
 | recipe_id | string | Recipe id |
-| stock_name | string | Stock name |
-| stock_img | image | Stock image |
-| quantity | int | Stock quantity |
 | LST | int | Low stock threshold of a stock |
-| selling_price | ing | Selling price of a stock |
 | sell_by_date | Datetime | A stock can be sold until a specified date. |
+| stock_less_than | int | If the stock amount less than specified, system will notify to the user |
 
 EXAMPLE
 ```json
 {
-   "recipe_id": "xafqwtafasfdaf32514asd2"
-   "stock_name": "Butter cookies",
-   "stock_img": "image",
-   "quantity": 30,
+   "recipe_id": "xafqwtafasfdaf32514asd2",
    "LST": 3,
-   "selling_price": 50,
-   "sell_by_date": "2024-04-16T01:34:00.000Z"
+   "sell_by_date": "2024-04-16T01:34:00.000Z",
+   "stock_less_than": 3
 }
 ```
 #### Success
