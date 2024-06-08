@@ -155,16 +155,13 @@ Add a new recipe of bakery store
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
 | user_id | string | User ID |
-| recipe_name | string | Recipe name |
-| recipe_img | Image | Recipe image |
+| recipe_eng_name | string | Recipe English name |
+| recipe_thai_img | Image | Recipe Thai image |
 | total_time | string | Recipe total time |
 | servings | int | Recipe servings |
 | recipe_ingredients | Object[] | Recipe ingredient data |
 | instruction_img | image | Instruction image url |
 | instruction_steps | String[] | Instruction steps |
-| hidden_cost | double | Hidden cost percentage |
-| labor_cost | double | labor cost in baht per hour |
-| profit_margin | double | Profit margin percentage |
 
 EXAMPLE
 
@@ -190,10 +187,7 @@ EXAMPLE
       "Add the egg yolks and vanilla. Mix until combined.",
       "In a separate bowl whisk together the flour and salt.",
       "Slowly add the flour mixture to the butter mixture. Mix on low until combined, scraping down the sides of the bowl as needed."
-   ],
-   "hidden_cost": 10,
-   "labor_cost": 150,
-   "profit_margin": 30
+   ]
 }
 ```
 
