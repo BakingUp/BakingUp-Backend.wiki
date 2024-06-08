@@ -36,22 +36,22 @@ EXAMPLE
       {
          "order_id": "xafqwtafasfdaf32514asd2",
          "total": 150,
-         "order_date": "2024-04-16T01:34:00.000Z",
-         "pick_up_date": "2024-04-16T01:34:00.000Z",
+         "order_date": "16/04/2024 01:34 AM",
+         "pick_up_date": "16/04/2024 01:54 AM",
          "order_status": "Success",
          "is_preorder": true,
        },
    {
          "order_id": "xafqwtafasfdaf32514asd2",
          "total": 150,
-         "date": "2024-04-16T01:34:00.000Z",
+         "date": "16/04/2024 01:34 AM",
          "order_status": "Process",
          "is_preorder": false,
        },
    {
          "order_id": "xafqwtafasfdaf32514asd2",
          "total": 150,
-         "date": "2024-04-16T01:34:00.000Z",
+         "date": "16/04/2024 01:34 AM",
          "order_status": "Canceled",
          "is_preorder": false,
        }
@@ -159,9 +159,9 @@ EXAMPLE
    "customer_name": "Alice M",
    "phone_number": "0812348392",
    "order_platform": "Facebook page",
-   "order_date": "2024-04-16T01:34:00.000Z",
+   "order_date": "16/04/2024 01:34 AM",
    "order_type": "Personal",
-   "pick_up_date_time": "2024-04-19T01:34:00.000Z",
+   "pick_up_date_time": "16/04/2024 01:45 AM",
    "pick_up_method": "Personal",
    "order_taken_by": "Orathia J",
    "order_stocks": [
@@ -221,7 +221,7 @@ EXAMPLE
    "order_id": "xafqwtafasfdaf32514asd2"
    "order_status": "Success",
    "order_platform": "Store",
-   "order_date": "11/02/2024",
+   "order_date": "2024-04-16T01:34:00.000Z",
    "order_type": "Personal",
    "order_customer_name": "Orathai",
    "order_stocks": [
@@ -340,7 +340,7 @@ EXAMPLE
    "order_id": "xafqwtafasfdaf32514asd2"
    "order_status": "Success",
    "order_platform": "Store",
-   "order_date": "11/02/2024",
+   "order_date": "2024-04-16T01:34:00.000Z",
    "order_type": "Personal",
    "order_customer_name": "Orathai",
    "order_stocks": [
