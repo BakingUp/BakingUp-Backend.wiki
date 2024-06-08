@@ -250,7 +250,8 @@ Edit existing recipe detail
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
 | recipe_id | string | Recipe id |
-| recipe_name | string | Recipe name |
+| recipe_eng_name | string | Recipe English name |
+| recipe_thai_name | string | Recipe Thai name |
 | recipe_img | image | Recipe image |
 | total_time | time | Total time for process the bakery follow by recipe |
 | serving | int | Recipe’s serving number |
@@ -259,7 +260,8 @@ EXAMPLE
 ```json
 {
    "recipe_id": "xafqwtafasfdaf32514asd2",
-   "recipe_name": "Butter Chocolate cookies",
+   "recipe_eng_name": "Butter Chocolate cookies",
+   "recipe_thai_name": "คุกกี้ช็อคโกแลตเนย",
    "recipe_img": "image.jpg",
    "total_time": "2000-01-01T01:34:00.000Z",
    "serving": 40
