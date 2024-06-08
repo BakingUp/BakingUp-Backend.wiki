@@ -322,7 +322,8 @@ EXAMPLE
    "recipe_id":"xafqwtafasfdaf32514asd2",
    "recipe_ingredients":[
       {
-         "ingredient":"butter",
+         "ingredient_thai":"เนย",
+         "ingredient_eng":"butter",
          "ingredient_img":"image",
          "ingredient_quantity":"227 g"
       }
@@ -376,7 +377,9 @@ Edit the existing recipe instructions.
 |-----------|:-------:|:--------------------------------------------------:|
 | recipe_id | string | Recipe id |
 | instruction_img | image[] | Recipe instruction image |
-| recipe_instructions | String[] | Recipe instructions |
+| recipe_instructions_eng | String[] | English recipe instructions  |
+| recipe_instructions_thai | String[] | Thai recipe instructions |
+
 
 
 EXAMPLE
@@ -384,12 +387,19 @@ EXAMPLE
 {
    "recipe_id": "xafqwtafasfdaf32514asd2",
    "instruction_img": ["image01.jpg","image02.jpg"],
-   "recipe_instructions": [
+   "recipe_instructions_eng": [
       "Preheat oven to 350°F. Line a large baking sheet with parchment paper.",
       "In a large bowl using a hand mixer on medium speed, cream together the butter and sugar until light and fluffy.",
       "Add the egg yolks and vanilla. Mix until combined.",
       "In a separate bowl whisk together the flour and salt.",
       "Slowly add the flour mixture to the butter mixture. Mix on low until combined, scraping down the sides of the bowl as needed."
+   ],
+   "recipe_instructions_thai": [
+     "เปิดเตาอบที่ 350°F วางถาดอบขนาดใหญ่ด้วยกระดาษ parchment",
+     "ในชามใบใหญ่โดยใช้เครื่องตีแบบมือถือด้วยความเร็วปานกลาง ตีเนยและน้ำตาลให้เข้ากันจนสีอ่อนและฟู",
+     "ใส่ไข่แดงและวานิลลา ผสมจนเข้ากัน",
+     "ในชามอีกใบ ผสมแป้งและเกลือเข้าด้วยกัน",
+     "ค่อยๆ ใส่ส่วนผสมแป้งลงในส่วนผสมเนย ผสมด้วยความเร็วต่ำจนเข้ากัน โดยขูดด้านข้างของชามตามต้องการ"
    ]
 }
 ```
