@@ -64,6 +64,75 @@ EXAMPLE
 
 ***
 
+### Get stock detail
+Get detail of a stock
+
+#### URL
+`GET /stock/getStockDetail`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| recipe_id | string | Recipe id |
+
+EXAMPLE
+```json
+{
+   "recipe_id": "xafqwtafasfdaf32514asd2",
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| recipe_name | String | Recipe name |
+| created_at | dateTime | Time the stock was created |
+| LST | int | Low stock threshold of a stock |
+| ingredient_less_than	 | int | If the ingredient amount less than specified, system will notify to the user |
+| selling_price | double | Selling price |
+| stock_details | Object[] | Stock detail objects |
+
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "recipe_name": "Butter cookies",
+   "created_at": "2024-04-16T01:34:00.000",
+   "lst": 3,
+   "ingredient_less_than": 2,
+   "selling_price": 30.2
+   "stock_details": [
+      {
+         "quantity": 10,
+         "sell_by_date": "2024-04-16T01:34:00.000Z"
+      }
+   ]
+}
+```
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot get stock detail."
+}
+```
+
+***
+
 ### Add a stock
 Add a new stock that was made from a recipe
 
