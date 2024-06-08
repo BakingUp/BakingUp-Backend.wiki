@@ -32,6 +32,7 @@ EXAMPLE
    "status": 200,
    "ingredients": [
       {
+         "ingredient_id" : "xafqwtafasfdaf32514asd2",
          "ingredient_name": "All-purpose flour",
          "quantity": "1.4 kg",
          "stock": 2,
@@ -39,6 +40,7 @@ EXAMPLE
          "expiration_status": "red"
       },
       {
+         "ingredient_id" : "xafqwtafasfdaf32514asd3",
          "ingredient_name": "Sugar",
          "quantity": "1 kg",
          "stock": 1,
@@ -95,6 +97,7 @@ RESPONSE
 | ingredient_quantity | string | Ingredient quantity |
 | stock_amount | int | Stock amount |
 | ingredient_url | string | Ingredient image url |
+| ingredient_less_than | int | If the ingredient amount less than specified, system will notify to the user |
 | stocks | Object[] | Stocks data |
 
 EXAMPLE
@@ -105,8 +108,10 @@ EXAMPLE
    "ingredient_quantity": "1.4 kg",
    "stock_amount": 2,
    "ingredient_url": "1.1.1.1/img/123456.jpg",
+   "ingredient_less_than": 3
    "stocks": [
       {
+         "stock_id": "xafqwtafasfdaf32514ade3",
          "stock_name": "F1",
          "price": "37/kg",
          "quantity": "1 kg",
@@ -114,6 +119,7 @@ EXAMPLE
          "expiration_status": "red"
       },
       {
+         "stock_id": "xafqwtafasfdaf32514ade4",
          "stock_name": "F2",
          "price": "33/kg",
          "quantity": "1.9 kg",
