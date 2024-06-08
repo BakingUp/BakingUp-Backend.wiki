@@ -271,10 +271,10 @@ EXAMPLE
 ```json
 {
    "recipe_name": "Butter Cookies",
-   “sell_by_date”: “2024-04-16T01:34:00.000”,
-   “cooking_time”: “2024-04-16T01:34:00.000”,
-   “quantity”: 30,
-   “Note”: “note”
+   "sell_by_date": "2024-04-16T01:34:00.000",
+   "cooking_time": "2024-04-16T01:34:00.000",
+   "quantity": 30,
+   "note": "note"
 }
 ```
 #### Success
@@ -332,10 +332,10 @@ EXAMPLE
 ```json
 {
    "recipe_name": "Butter Cookies",
-   “sell_by_date”: “2024-04-16T01:34:00.000”,
-   “cooking_time”: “2024-04-16T01:34:00.000”,
-   “quantity”: 30,
-   “Note”: “note”
+   "sell_by_date": "2024-04-16T01:34:00.000",
+   "cooking_time": "2024-04-16T01:34:00.000",
+   "quantity": 30,
+   "note": "note"
 }
 ```
 #### Success
