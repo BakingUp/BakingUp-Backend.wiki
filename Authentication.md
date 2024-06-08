@@ -14,7 +14,7 @@ This path goes under `/auth/***`
 | last_name |  string | Last name of the user |
 | tel |  string | Telephone number of the user |
 | store_name |  string | Store name |
-| device_token | string | device token |
+| device_token | string | device token used to specify that the user uses which device |
 
 EXAMPLE
 ```json
