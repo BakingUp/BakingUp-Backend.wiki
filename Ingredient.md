@@ -605,14 +605,12 @@ Delete existing ingredient batch of the ingredient
 
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
-| ingredient_id | string | Ingredient Id |
-| batch_name| string | Batch name |
+| ingredient_stock_id | string | Ingredient stock Id |
 
 EXAMPLE
 ```json
 {
-   "ingredient_id": "xafqwtafasfdaf32514asd2",
-   "batch_name": "F1",
+   "ingredient_stock_id": "xafqwtafasfdaf32514asd2"
 }
 ```
 #### Success
@@ -649,6 +647,7 @@ EXAMPLE
 ```
 
 ***
+
 
 ### Delete a batch note
 Delete a specific note for the ingredient batch.
