@@ -34,7 +34,8 @@ EXAMPLE
          "title": "Expiration date approaching",
          "message": "Your flour batch F1 will expire in 2 days!",
          "created_at": "2024-04-16T01:34:00.000Z",
-         "is_read": false
+         "is_read": false,
+         "noti_type": "ingredient"
       }
    ]
 }
