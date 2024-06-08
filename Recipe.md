@@ -373,7 +373,7 @@ Edit the existing recipe instructions.
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
 | recipe_id | string | Recipe id |
-| instruction_img | image | Recipe instruction image |
+| instruction_img | image[] | Recipe instruction image |
 | recipe_instructions | String[] | Recipe instructions |
 
 
@@ -381,7 +381,7 @@ EXAMPLE
 ```json
 {
    "recipe_id": "xafqwtafasfdaf32514asd2",
-   "instruction_img": "image.jpg",
+   "instruction_img": ["image01.jpg","image02.jpg"],
    "recipe_instructions": [
       "Preheat oven to 350°F. Line a large baking sheet with parchment paper.",
       "In a large bowl using a hand mixer on medium speed, cream together the butter and sugar until light and fluffy.",
