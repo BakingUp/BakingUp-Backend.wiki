@@ -253,6 +253,129 @@ EXAMPLE
 ```
 ***
 
+### Create stock batch
+Create a new stock batch
+
+#### URL
+`POST /stock/createStockBatch`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| recipe_name | string | Recipe name |
+| sell_by_date | DateTime | A stock can be sold until a specified date. |
+| cooking_time | string | Total time of cooking |
+| quantity | int | Required stock batch amount |
+
+EXAMPLE
+```json
+{
+   "recipe_name": "Butter Cookies",
+   “sell_by_date”: “2024-04-16T01:34:00.000”,
+   “cooking_time”: “2024-04-16T01:34:00.000”,
+   “quantity”: 30,
+   “Note”: “note”
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 200,
+    "message": "Successfully create stock batch."
+}
+```
+
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot create stock batch."
+}
+```
+
+***
+
+### Edit stock batch
+Create a new stock batch
+
+#### URL
+`PUT /stock/editStockBatch`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| recipe_name | string | Recipe name |
+| sell_by_date | DateTime | A stock can be sold until a specified date. |
+| cooking_time | string | Total time of cooking |
+| quantity | int | Required stock batch amount |
+
+EXAMPLE
+```json
+{
+   "recipe_name": "Butter Cookies",
+   “sell_by_date”: “2024-04-16T01:34:00.000”,
+   “cooking_time”: “2024-04-16T01:34:00.000”,
+   “quantity”: 30,
+   “Note”: “note”
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 200,
+    "message": "Successfully edit stock batch."
+}
+```
+
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot edit stock batch."
+}
+```
+
+***
+
+
 ### Delete a stock
 Delete an existing stock 
 
