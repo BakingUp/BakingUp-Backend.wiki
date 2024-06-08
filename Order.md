@@ -351,6 +351,7 @@ Edit an order detail of the specified order
 | order_date | string | Order date |
 | order_type | enum | Order type |
 | order_customer_name | string | Order’s customer name|
+| order_taken_by | string | The name of someone who takes the order |
 | order_stocks | Object[] | Stocks of a order|
 | total | double | Total price|
 | profit | double | Order profit|
@@ -364,6 +365,7 @@ EXAMPLE
    "order_date": "2024-04-16T01:34:00.000Z",
    "order_type": "Personal",
    "order_customer_name": "Orathai",
+   "order_taken_by": "Somsri",
    "order_stocks": [
       {
          "name": "Butter Cookies",
