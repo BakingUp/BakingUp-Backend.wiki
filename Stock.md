@@ -237,3 +237,58 @@ EXAMPLE
 ```
 
 ***
+
+### Delete a stock batch
+Delete an existing stock batch
+
+#### URL
+`DELETE /stock/deleteStockBatch`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| recipe_id | string | Recipe id |
+| batch_created_at | string | when stock batch is created at |
+EXAMPLE
+```json
+{
+    "recipe_id": "xafqwtafasfdaf32514asd2",
+    "batch_created_at": "2024-06-08T07:21:27.860Z"
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "message": "Successfully delete a stock batch."
+}
+```
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot delete a stock batch."
+}
+```
+
+***
