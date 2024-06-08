@@ -377,7 +377,18 @@ EXAMPLE
       }
    ],
    "total": 250,
-   "profit": 75
+   "profit": 75,
+   "notes": [
+      {
+
+         "ingredient_note": "Used 300 g for personal use",
+         "note_created_at": "29/03/2024",
+      },
+      {
+         "ingredient_note": "Used 300 g for personal use",
+         "note_created_at": "28/03/2024",
+      }
+   ]
 }
 ```
 
@@ -397,7 +408,7 @@ EXAMPLE
 | order_stocks | Object[] | Stocks data
 | total | double | Total price |
 | profit | double | Order profit |
-
+| notes | Object[] | Notes data |
 
 EXAMPLE
 ```json
