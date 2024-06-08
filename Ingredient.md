@@ -561,3 +561,57 @@ EXAMPLE
 ```
 
 ***
+
+### Delete a batch note
+Delete a specific note for the ingredient batch.
+
+#### URL
+`DELETE /ingredient/deleteIngredientBatchNote`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| stock_id | string | Stock Id |
+| note_create_at || string | When note is created at |
+
+EXAMPLE
+```json
+{
+   "stock_id": "xafqwtafasfdaf32514asd2",
+   "note_create_at": "2024-06-08T07:21:27.860Z"
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status |
+| message | string| Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "message": "Successfully delete an ingredient batch note"
+}
+```
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot delete an ingredient batch note"
+}
+```
+
+***
