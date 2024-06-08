@@ -106,8 +106,8 @@ RESPONSE
 | order_customer_name | string | Order’s customer name|
 | order_stocks | Object[] | Stocks of a order|
 | total | double | Total price|
-| profit | double | Order profit|
-
+| profit | double | Order profit |
+| notes | Object[] | Notes data |
 
 EXAMPLE
 ```json
@@ -126,7 +126,18 @@ EXAMPLE
       }
    ],
    "total": 250,
-   "profit": 75
+   "profit": 75,
+   "notes": [
+      {
+
+         "ingredient_note": "Used 300 g for personal use",
+         "note_created_at": "29/03/2024",
+      },
+      {
+         "ingredient_note": "Used 300 g for personal use",
+         "note_created_at": "28/03/2024",
+      }
+   ]
 }
 ```
 
@@ -139,6 +150,7 @@ RESPONSE
 | status | int | Response status code |
 | customer_name | string | Customer name |
 | phone_number | string | Customer phone number |
+| order_status | enum | Order status |
 | order_platform | string | Order platform |
 | order_date | DateTime | Order date |
 | order_type | enum | Type of order |
@@ -148,6 +160,7 @@ RESPONSE
 | order_stocks | Object[] | Stocks data
 | total | double | Total price |
 | profit | double | Order profit |
+| notes | Object[] | Notes data |
 
 EXAMPLE
 ```json
@@ -155,6 +168,7 @@ EXAMPLE
    "status": 200,
    "customer_name": "Alice M",
    "phone_number": "0812348392",
+   "order_status": "In progress",
    "order_platform": "Facebook page",
    "order_date": "16/04/2024 01:34 AM",
    "order_type": "Personal",
@@ -169,7 +183,18 @@ EXAMPLE
       }
    ],
    "total": 250,
-   "profit": 75
+   "profit": 75,
+   "notes": [
+      {
+
+         "ingredient_note": "Used 300 g for personal use",
+         "note_created_at": "29/03/2024",
+      },
+      {
+         "ingredient_note": "Used 300 g for personal use",
+         "note_created_at": "28/03/2024",
+      }
+   ]
 }
 ```
 
@@ -310,7 +335,6 @@ EXAMPLE
 ```
 
 ***
-
 
 ### Edit an order detail
 Edit an order detail of the specified order 
