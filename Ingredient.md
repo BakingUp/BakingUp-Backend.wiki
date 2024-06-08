@@ -148,6 +148,84 @@ EXAMPLE
 
 ***
 
+### Get ingredient stock detail
+Retrieve ingredient stock detail data
+
+#### URL
+`GET /ingredient/getIngredientStockDetail`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| ingredient_stock_id | string | Id of the specific ingredient to retrieve information |
+
+EXAMPLE
+```json
+{
+    "ingredient_stock_id": "xafqwtafasfdaf32514asd2"
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status |
+| ingredient_eng_name | string | Ingredient English name |
+| ingredient_thai_name | string | Ingredient Thai name |
+| ingredient_quantity | string | Ingredient quantity |
+| ingredient_brand | string | Ingredient brand |
+| ingredient_supplier | string | Ingredient supplier |
+| price | double | Price |
+| ingredient_stock_url | string | Ingredient stock image url |
+| day_before_expire | string | Number of days before expiration date reminder |
+| notes | Object[] | Notes data |
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "ingredient_eng_name": "All-purpose flour",
+   "ingredient_thai_name": "แป้งอเนกประสงค์",
+   "ingredient_quantity": "1 kg",
+   "ingredient_brand": "KITE",
+   "ingredient_supplier": "",
+   "ingredient_supplier": "",
+   "ingredient_stock_url": "1.1.1.1/img/123456.jpg",
+   "day_before_expire": "29/03/2024",
+   "notes": [
+      {
+
+         "ingredient_note": "Used 300 g for personal use",
+         "note_created_at": "29/03/2024",
+      },
+      {
+         "ingredient_note": "Used 300 g for personal use",
+         "note_created_at": "28/03/2024",
+      }
+   ]
+}
+```
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot get ingredient stock detail"
+}
+```
+
+***
+
 ### Get ingredient detail from a receipt
 Retrieve ingredient detail data from a receipt by using Gemini AI
 
