@@ -257,7 +257,8 @@ EXAMPLE
    "status": 200,
    "ingredients": [
       {
-         "name": "Dragon Fruit",
+         "eng_name": "Dragon Fruit",
+         "thai_name": "แก้วมังกร",
          "price": "3.99",
          "quantity": "1"
       }
