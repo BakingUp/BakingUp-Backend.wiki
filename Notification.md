@@ -74,6 +74,7 @@ Create a new notification
 | message | string | Message that shows content of the notification |
 | created_at | dateTime | TimeStamp when the notification is created |
 | is_read | boolean | Status to show whether the notification is read or not |
+| noti_type | enum | notification type |
 
 EXAMPLE
 ```json
@@ -82,7 +83,8 @@ EXAMPLE
    "title": "Expiration date approaching",
    "message": "Your flour batch F1 will expire in 2 days!",
    "created_at": "2024-04-16T01:34:00.000Z",
-   "is_read": false
+   "is_read": false,
+   "noti_type": "ingredient"
 }
 ```
 #### Success
