@@ -427,19 +427,23 @@ Edit ingredient detail of an existing ingredient
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
 | ingredient_id | string | Ingredient Id |
-| name | string | Ingredient name |
+| ingredient_eng_name | string | Ingredient English name |
+| ingredient_thai_name | string | Ingredient Thai name |
 | unit | string | Measure unit of ingredient |
-| img | image | Ingredient image|
+| img | image | Ingredient image |
 | days_before_expiration | DateTime | Number of day before expiration date
+| ingredient_less_than | double | If the ingredient amount less than specified, system will notify to the user
 
 EXAMPLE
 ```json
 {
    "ingredient_id": "xafqwtafasfdaf32514asd2",
-   "name": "Dragon fruit",
+   "ingredient_eng_name": "All-purpose flour",
+   "ingredient_thai_name": "แป้งอเนกประสงค์",
    "unit": "kg",
-   "img": "dragon_fruit.jpg" 
-   "days_before_expiration": "2024-04-14T14:34:51.043Z",   
+   "img": "flour.jpg", 
+   "days_before_expiration": "2024-04-14T14:34:51.043Z",
+   "ingredient_less_than": 3.2,   
 }
 ```
 #### Success
