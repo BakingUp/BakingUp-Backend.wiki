@@ -1,29 +1,21 @@
 This path goes under `/user/***`
 # Profile page
 
-### Edit user info
-Edit the authenticated user's information
+### Get user info
+Get the authenticated user's information
 
 #### URL
-`PUT /user/editUserInfo`
+`GET /user/getUserInfo`
 #### REQUEST BODY
 
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
-| user_id | string | User id |
-| first_name | string | User’s first name |
-| last_name | string | User’s last name |
-| tel | string | User’s telephone number |
-| store_name | string | Store name |
+| user_id | string | User’s Id |
 
 EXAMPLE
 ```json
 {
-    "user_id": "xafqwtafasfdaf32514asd2",
-    "first_name": "John",
-    "last_name": "Doe",
-    "tel": "0123456789",
-    "store_name": "CS Bakery"
+    "user_id": "asdaercaqwvefwq123",
   }
 ```
 #### Success
@@ -32,16 +24,22 @@ EXAMPLE
 RESPONSE
 | Parameter | Type | Description |
 |---------|:-------:|:----------------------------------------------------------:|
-| status | int | Response status code |
-| message | string | Message that shows the result of the request |
-
+| first_name | string | User’s first name |
+| last_name | string | User’s last name |
+| email | string | User’s email |
+| tel | string | User’s telephone number |
+| store_name | string | Store name |
 
 EXAMPLE
 ```json
 {
-    "status": 200
-    "message": "Successfully edit the user information."
-}
+    "first_name": "John",
+    "last_name": "Doe",
+    "tel": "0123456789",
+     "email": "nao.ddd@gmail.com",
+    "store_name": "CS Bakery"
+  }
+
 ```
 
 #### Fail
@@ -57,8 +55,9 @@ EXAMPLE
 ```json
 {
     "status": 400
-    "message": "Cannot edit the user information."
+    "message": "Cannot get the user information."
 }
 ```
 
 ***
+
