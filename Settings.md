@@ -239,3 +239,60 @@ EXAMPLE
 ```
 
 ***
+
+### Change color expired icon
+Change the color of expired icon
+
+#### URL
+`PUT /settings/changeColorExpired`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| user_id | string | User id |
+| black_expiration_date | int | Black expiration date icon |
+| red_expiration_date | int | Red expiration date icon |
+| yellow_expiration_date | int | Yellow expiration date icon |
+EXAMPLE
+```json
+{
+   "user_id": "xafqwtafasfdaf32514asd2",
+   "black_expiration_date": 4,
+   "red_expiration_date": 6,
+   "yellow_expiration_date": 8
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status |
+| message | string| Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "message": "Successfully change the color of expiration icon"
+}
+```
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot change the color of expiration icon"
+}
+```
+
+***
