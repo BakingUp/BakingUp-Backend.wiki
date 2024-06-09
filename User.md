@@ -36,9 +36,9 @@ EXAMPLE
     "first_name": "John",
     "last_name": "Doe",
     "tel": "0123456789",
-     "email": "nao.ddd@gmail.com",
+    "email": "nao.ddd@gmail.com",
     "store_name": "CS Bakery"
-  }
+}
 
 ```
 
