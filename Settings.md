@@ -167,3 +167,75 @@ EXAMPLE
 ```
 
 ***
+
+### Change fix-cost
+Change the fix-cost
+
+#### URL
+`PUT /settings/changeFixCost`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| user_id | string | User id |
+| rent | double | Rent cost |
+| salaries | double | Salaries |
+| insurance | double | Insurance cost |
+| subscriptions | double | Subscription cost |
+| advertising | double | Advertisement cost |
+| electricity | double | Electricity cost |
+| water | double | Water cost |
+| gas | double | Gas cost |
+| other | double | Other fix cost |
+| note | string | Fix-cost note |
+
+EXAMPLE
+```json
+{
+   "user_id": "xafqwtafasfdaf32514asd2",
+   "rent": 50.2,
+   "salaries": 50.2,
+   "insurance": 50.2,
+   "subscriptions": 50.2,
+   "advertising": 50.2,
+   "electricity": 50.2,
+   "water": 50.2,
+   "gas": 50.2,
+   "other": 50.2,
+   "note": "For Alice",
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status |
+| message | string| Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "message": "Successfully change the fix cost"
+}
+```
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot change the fix cost"
+}
+```
+
+***
