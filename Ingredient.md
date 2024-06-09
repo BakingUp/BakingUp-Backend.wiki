@@ -659,7 +659,7 @@ Delete a specific note for the ingredient batch.
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
 | stock_id | string | Stock Id |
-| note_create_at || string | When note is created at |
+| note_create_at | string | When note is created at |
 
 EXAMPLE
 ```json
