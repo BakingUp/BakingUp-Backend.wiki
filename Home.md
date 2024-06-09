@@ -126,3 +126,92 @@ EXAMPLE
 ```
 
 ***
+
+### Get dashboard chart data
+
+Get data of each chart on dashboard
+
+#### URL
+`GET /home/getDashboardChartData`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| user_id | string | User id |
+
+EXAMPLE
+```json
+{
+  "user_id": "xafqwtafasfdaf32514asd2"
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| cost_revenue|Object[] | Cost & Revenue chart data|
+| revenue_by_month|Object[] | Revenue by month chart data|
+| net_profit|Object[] | Net profit chart data|
+| profit_threshold|Object[] | Profit threshold chart data|
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "notis": [
+      {
+         "status": 200,
+         "cost_revenue": [
+      	{
+               month: 1,
+	   revenue: 5000,
+	   cost: 3000,
+	   net_profit: 2000
+}
+         ],
+        revenue_by_month: [
+ 	{
+	   month: 1,
+	   revenue: 5000
+}
+        ],
+         net_profit: [
+ 	{
+	   month: 1,
+	   profit: 2000
+}
+        ],
+	profit_threshold: [
+	{
+	  Name: "Butter Cookies",
+	  threshold: 30
+}
+       ]
+
+           }
+   ]
+}
+```
+
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot get data for all charts.
+"
+}
+```
+
+***
