@@ -16,7 +16,7 @@ EXAMPLE
 ```json
 {
     "user_id": "asdaercaqwvefwq123",
-  }
+}
 ```
 #### Success
 `200` (OK)
