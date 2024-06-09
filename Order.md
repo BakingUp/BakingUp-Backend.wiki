@@ -35,6 +35,7 @@ EXAMPLE
    "orders": [
       {
          "order_id": "xafqwtafasfdaf32514asd2",
+         "order_index": 1,
          "total": 150,
          "order_date": "16/04/2024 01:34 AM",
          "pick_up_date": "16/04/2024 01:54 AM",
@@ -42,12 +43,14 @@ EXAMPLE
        },
    {
          "order_id": "xafqwtafasfdaf32514asd2",
+         "order_index": 2,
          "total": 150,
          "date": "16/04/2024 01:34 AM",
          "order_status": "Process",
        },
    {
          "order_id": "xafqwtafasfdaf32514asd2",
+         "order_index": 3,
          "total": 150,
          "date": "16/04/2024 01:34 AM",
          "order_status": "Canceled",
@@ -99,6 +102,7 @@ RESPONSE
 | Parameter | Type | Description |
 |-----------|:-------:|:-----------------------------------------------------------:|
 | status | int | Response status code |
+| order_index | int | Order index |
 | order_status | enum | Order status |
 | order_platform | enum | Order platform |
 | order_date | string | Order date |
@@ -113,6 +117,7 @@ EXAMPLE
 ```json
 {
    "status": 200,
+   "order_index": 1,
    "order_status": "Success",
    "order_platform": "Store",
    "order_date": "11/02/2024",
@@ -148,6 +153,7 @@ RESPONSE
 | Parameter | Type | Description |
 |-----------|:-------:|:-----------------------------------------------------------:|
 | status | int | Response status code |
+| order_index | int | Order index |
 | customer_name | string | Customer name |
 | phone_number | string | Customer phone number |
 | order_status | enum | Order status |
@@ -166,6 +172,7 @@ EXAMPLE
 ```json
 {
    "status": 200,
+   "order_index": 1,
    "customer_name": "Alice M",
    "phone_number": "0812348392",
    "order_status": "In progress",
