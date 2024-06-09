@@ -16,7 +16,7 @@ EXAMPLE
 ```json
 {
     "user_id": "asdaercaqwvefwq123",
-}
+  }
 ```
 #### Success
 `200` (OK)
@@ -29,6 +29,7 @@ RESPONSE
 | email | string | User’s email |
 | tel | string | User’s telephone number |
 | store_name | string | Store name |
+| production_queue | Object[] | Preorder queue of customer |
 
 EXAMPLE
 ```json
@@ -36,9 +37,16 @@ EXAMPLE
     "first_name": "John",
     "last_name": "Doe",
     "tel": "0123456789",
-    "email": "nao.ddd@gmail.com",
+     "email": "nao.ddd@gmail.com",
     "store_name": "CS Bakery"
-}
+    "production_queue": [
+       {
+         "name":"strawberry_shortcake",
+         "quantity": 10,
+         "pick_up_date": "12/06/2024"
+       }
+    ]
+  }
 
 ```
 
