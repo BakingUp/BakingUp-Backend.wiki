@@ -41,6 +41,7 @@ EXAMPLE
     "store_name": "CS Bakery"
     "production_queue": [
        {
+         "order_index": 1,
          "name":"strawberry_shortcake",
          "quantity": 10,
          "pick_up_date": "12/06/2024"
