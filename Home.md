@@ -166,28 +166,28 @@ EXAMPLE
          "status": 200,
          "cost_revenue": [
       	{
-               month: 1,
-	   revenue: 5000,
-	   cost: 3000,
-	   net_profit: 2000
+               "month": 1,
+	   "revenue": 5000,
+	   "cost": 3000,
+	   "net_profit": 2000
 }
          ],
-        revenue_by_month: [
+        "revenue_by_month": [
  	{
-	   month: 1,
-	   revenue: 5000
+	   "month": 1,
+	   "revenue": 5000
 }
         ],
-         net_profit: [
+         "net_profit": [
  	{
-	   month: 1,
-	   profit: 2000
+	   "month": 1,
+	   "profit": 2000
 }
         ],
-	profit_threshold: [
+	"profit_threshold": [
 	{
-	  Name: "Butter Cookies",
-	  threshold: 30
+	  "name": "Butter Cookies",
+	  "threshold": 30
 }
        ]
 
@@ -209,8 +209,7 @@ EXAMPLE
 ```json
 {
     "status": 400,
-    "message": "Cannot get data for all charts.
-"
+    "message": "Cannot get data for all charts."
 }
 ```
 
