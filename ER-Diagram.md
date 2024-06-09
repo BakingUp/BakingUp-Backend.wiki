@@ -1,1 +1,1 @@
-![BakingUp ER Diagram](https://github.com/BakingUp/BakingUp-Backend/assets/82791342/6e13c8bf-c005-4762-a40c-3ffa99019404)
+![BakingUp ER Diagram](https://github.com/BakingUp/BakingUp-Backend/assets/82791342/06d3f57a-df88-4024-9694-cce9c3141d83)
