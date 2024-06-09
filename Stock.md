@@ -441,6 +441,7 @@ Delete an existing stock batch
 |-----------|:-------:|:--------------------------------------------------:|
 | recipe_id | string | Recipe id |
 | batch_created_at | string | when stock batch is created at |
+
 EXAMPLE
 ```json
 {
