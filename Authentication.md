@@ -212,7 +212,7 @@ EXAMPLE
 ```json
 {
     "status": 400
-    "message": "Cannot delete all except this device token.”
+    "message": "Cannot delete all except this device token."
 }
 ```
 ***
