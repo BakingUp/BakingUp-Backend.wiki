@@ -175,6 +175,58 @@ EXAMPLE
 
 ***
 
+### Get language
+Get the application language
+
+#### URL
+`GET /settings/getLanguage`
+#### REQUEST BODY
+
+| Parameter | Type | Description |
+|-----------|:-------:|:--------------------------------------------------:|
+| user_id | string | User id |
+
+EXAMPLE
+```json
+{
+   "user_id": "xafqwtafasfdaf32514asd2"
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status |
+| language | string | Language |
+
+EXAMPLE
+```json
+{
+   "status": 200,
+   "language": "English"
+}
+```
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot get the language"
+}
+```
+
+***
+
 ### Change language
 Change the application language
 
