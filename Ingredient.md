@@ -103,30 +103,36 @@ RESPONSE
 EXAMPLE
 ```json
 {
-   "status": 200,
-   "ingredient_name": "All-purpose flour",
-   "ingredient_quantity": "1.4 kg",
-   "stock_amount": 2,
-   "ingredient_url": "1.1.1.1/img/123456.jpg",
-   "ingredient_less_than": 3
-   "stocks": [
-      {
-         "stock_id": "xafqwtafasfdaf32514ade3",
-         "stock_url": "1.1.1.1/img/123456.jpg",
-         "price": "37/kg",
-         "quantity": "1 kg",
-         "expiration_date": "29/03/2024",
-         "expiration_status": "red"
-      },
-      {
-         "stock_id": "xafqwtafasfdaf32514ade4",
-         "stock_url": "1.1.1.1/img/123456.jpg",
-         "price": "33/kg",
-         "quantity": "1.9 kg",
-         "expiration_date": "29/03/2024"
-         "expiration_status": "green"
-      }
-   ]
+    "status": 200,
+    "message": "Success",
+    "data": {
+        "ingredient_name": "Test Ingredient",
+        "ingredient_quantity": "12.8 g",
+        "stock_amount": 2,
+        "ingredient_url": [
+            "https://i.imgur.com/RLsjqFm.png",
+            "https://i.imgur.com/RLsjqFm.png"
+        ],
+        "ingredient_less_than": 1,
+        "stocks": [
+            {
+                "stock_id": "1",
+                "stock_url": "https://i.imgur.com/RLsjqFm.png",
+                "price": "13.2/g",
+                "quantity": "1.4 g",
+                "expiration_date": "24/08/2026",
+                "expiration_status": "green"
+            },
+            {
+                "stock_id": "2",
+                "stock_url": "https://i.imgur.com/RLsjqFm.png",
+                "price": "133.2/g",
+                "quantity": "11.4 g",
+                "expiration_date": "25/08/2026",
+                "expiration_status": "green"
+            }
+        ]
+    }
 }
 ```
 #### Fail
