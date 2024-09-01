@@ -80,15 +80,6 @@ Retrieve ingredient detail data
 |-----------|:-------:|:--------------------------------------------------:|
 | ingredient_id | string | Id of the specific ingredient to retrieve information |
 
-EXAMPLE
-```json
-{
-    "ingredient_id": "xafqwtafasfdaf32514asd2"
-}
-```
-#### Success
-`200` (OK)
-
 RESPONSE
 | Parameter | Type | Description |
 |-----------|:-------:|:-----------------------------------------------------------:|
