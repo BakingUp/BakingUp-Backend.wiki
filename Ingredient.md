@@ -73,8 +73,8 @@ EXAMPLE
 Retrieve ingredient detail data
 
 #### URL
-`GET /ingredient/getIngredientDetail`
-#### REQUEST BODY
+`GET /ingredient/getIngredientDetail/xafqwtafasfdaf32514asd2`
+#### REQUEST PARAMETER
 
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
