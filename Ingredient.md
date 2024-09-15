@@ -73,8 +73,8 @@ EXAMPLE
 Retrieve ingredient detail data
 
 #### URL
-`GET /ingredient/getIngredientDetail/xafqwtafasfdaf32514asd2`
-#### REQUEST PARAMETER
+`GET /ingredient/getIngredientDetail`
+#### REQUEST BODY
 
 | Parameter | Type | Description |
 |-----------|:-------:|:--------------------------------------------------:|
@@ -84,6 +84,7 @@ RESPONSE
 | Parameter | Type | Description |
 |-----------|:-------:|:-----------------------------------------------------------:|
 | status | int | Response status |
+| message | string | Message that shows the result of the request |
 | ingredient_name | string | Ingredient name |
 | ingredient_quantity | string | Ingredient quantity |
 | stock_amount | int | Stock amount |
@@ -134,12 +135,14 @@ RESPONSE
 |-----------|:-------:|:-----------------------------------------------------------:|
 | status | int | Response status code |
 | message | string | Message that shows the result of the request |
+| error | string | Error message |
 
 EXAMPLE
 ```json
 {
-    "status": 400,
-    "message": "Cannot get ingredient detail"
+  "status": 400,
+  "message": "Cannot get ingredient detail",
+  "error": "ErrNotFound"
 }
 ```
 
@@ -169,9 +172,11 @@ RESPONSE
 | Parameter | Type | Description |
 |-----------|:-------:|:-----------------------------------------------------------:|
 | status | int | Response status |
+| message | string | Message that shows the result of the request |
 | ingredient_eng_name | string | Ingredient English name |
 | ingredient_thai_name | string | Ingredient Thai name |
 | ingredient_quantity | string | Ingredient quantity |
+| ingredient_price | string | Ingredient price |
 | ingredient_brand | string | Ingredient brand |
 | ingredient_supplier | string | Ingredient supplier |
 | price | double | Price |
@@ -182,26 +187,24 @@ RESPONSE
 EXAMPLE
 ```json
 {
-   "status": 200,
-   "ingredient_eng_name": "All-purpose flour",
-   "ingredient_thai_name": "แป้งอเนกประสงค์",
-   "ingredient_quantity": "1 kg",
-   "ingredient_brand": "KITE",
-   "ingredient_supplier": "",
-   "ingredient_supplier": "",
-   "ingredient_stock_url": "1.1.1.1/img/123456.jpg",
-   "day_before_expire": "29/03/2024",
-   "notes": [
+  "status": 200,
+  "message": "Success",
+  "data": {
+    "ingredient_eng_name": "Test Ingredient",
+    "ingredient_thai_name": "วัตถุดิบ ทดสอบ",
+    "ingredient_quantity": "1.4 g",
+    "ingredient_price": "13.2",
+    "ingredient_brand": "Test Brand",
+    "ingredient_supplier": "Test Supplier",
+    "ingredient_stock_url": "https://i.imgur.com/RLsjqFm.png",
+    "day_before_expire": "31/08/2024",
+    "notes": [
       {
-
-         "ingredient_note": "Used 300 g for personal use",
-         "note_created_at": "29/03/2024",
-      },
-      {
-         "ingredient_note": "Used 300 g for personal use",
-         "note_created_at": "28/03/2024",
+        "ingredient_note": "This is a test note",
+        "note_created_at": "14/09/2024"
       }
-   ]
+    ]
+  }
 }
 ```
 #### Fail
@@ -212,12 +215,14 @@ RESPONSE
 |-----------|:-------:|:-----------------------------------------------------------:|
 | status | int | Response status code |
 | message | string | Message that shows the result of the request |
+| error | string | Error message |
 
 EXAMPLE
 ```json
 {
-    "status": 400,
-    "message": "Cannot get ingredient stock detail"
+  "status": 400,
+  "message": "Cannot get ingredient stock detail",
+  "error": "ErrNotFound"
 }
 ```
 
