@@ -26,7 +26,6 @@ RESPONSE
 |---------|:-------:|:----------------------------------------------------------:|
 | first_name | string | User’s first name |
 | last_name | string | User’s last name |
-| email | string | User’s email |
 | tel | string | User’s telephone number |
 | store_name | string | Store name |
 | production_queue | Object[] | Preorder queue of customer |
@@ -37,7 +36,6 @@ EXAMPLE
     "first_name": "John",
     "last_name": "Doe",
     "tel": "0123456789",
-     "email": "nao.ddd@gmail.com",
     "store_name": "CS Bakery"
     "production_queue": [
        {
