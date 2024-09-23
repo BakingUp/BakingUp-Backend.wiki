@@ -34,7 +34,7 @@ EXAMPLE
       {
          "order_id": "xafqwtafasfdaf32514asd2",
          "order_index": 1,
-         "order_platform": DELIVERY,
+         "order_platform": "DELIVERY",
          "is_pre_order": false,
          "total": 150,
          "date": "16/04/2024 01:34 AM",
@@ -43,7 +43,7 @@ EXAMPLE
       {
          "order_id": "xafqwtafasfdaf32514asd3",
          "order_index": 2,
-         "order_platform": DELIVERY,
+         "order_platform": "DELIVERY",
          "is_pre_order": false,
          "total": 150,
          "date": "16/04/2024 01:34 AM",
@@ -52,7 +52,7 @@ EXAMPLE
       {
          "order_id": "xafqwtafasfdaf32514asd4",
          "order_index": 3,
-         "order_platform": DELIVERY,
+         "order_platform": "DELIVERY",
          "is_pre_order": false,
          "total": 150,
          "date": "16/04/2024 01:34 AM",
