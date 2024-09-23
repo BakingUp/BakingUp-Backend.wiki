@@ -34,16 +34,17 @@ EXAMPLE
       {
          "order_id": "xafqwtafasfdaf32514asd2",
          "order_index": 1,
-         "pick_up_method": delivery,
-         "order_status": "Process",
+         "order_platform": delivery,
          "is_pre_order": true,
          "total": 150,
          "order_date": "16/04/2024 01:34 AM",
          "pick_up_date": "16/04/2024 01:54 AM",
+         "order_status": "Process",
        },
    {
          "order_id": "xafqwtafasfdaf32514asd2",
          "order_index": 2,
+         "order_platform": delivery,
          "is_pre_order": false,
          "total": 150,
          "date": "16/04/2024 01:34 AM",
@@ -52,6 +53,7 @@ EXAMPLE
    {
          "order_id": "xafqwtafasfdaf32514asd2",
          "order_index": 3,
+         "order_platform": delivery,
          "is_pre_order": false,
          "total": 150,
          "date": "16/04/2024 01:34 AM",
