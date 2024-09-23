@@ -34,24 +34,28 @@ EXAMPLE
       {
          "order_id": "xafqwtafasfdaf32514asd2",
          "order_index": 1,
+         "pick_up_method": DELIVERY,
+         "order_status": "Process",
+         "is_pre_order": true,
          "total": 150,
          "order_date": "16/04/2024 01:34 AM",
          "pick_up_date": "16/04/2024 01:54 AM",
-         "order_status": "Success",
        },
    {
          "order_id": "xafqwtafasfdaf32514asd2",
          "order_index": 2,
+         "is_pre_order": false,
          "total": 150,
          "date": "16/04/2024 01:34 AM",
-         "order_status": "Process",
+         "order_status": "Success",
        },
    {
          "order_id": "xafqwtafasfdaf32514asd2",
          "order_index": 3,
+         "is_pre_order": false,
          "total": 150,
          "date": "16/04/2024 01:34 AM",
-         "order_status": "Canceled",
+         "order_status": "Success",
        }
    ]
 }
