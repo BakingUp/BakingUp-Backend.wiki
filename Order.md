@@ -34,7 +34,7 @@ EXAMPLE
       {
          "order_id": "xafqwtafasfdaf32514asd2",
          "order_index": 1,
-         "pick_up_method": DELIVERY,
+         "pick_up_method": delivery,
          "order_status": "Process",
          "is_pre_order": true,
          "total": 150,
