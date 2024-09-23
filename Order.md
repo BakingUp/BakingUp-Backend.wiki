@@ -24,14 +24,12 @@ EXAMPLE
 RESPONSE
 | Parameter | Type | Description |
 |-----------|:-------:|:-----------------------------------------------------------:|
-| status | int | Response status code |
 | orders | Object[] | orders data |
 
 
 EXAMPLE
 ```json
 {
-   "status": 200,
    "orders": [
       {
          "order_id": "xafqwtafasfdaf32514asd2",
@@ -101,7 +99,6 @@ EXAMPLE
 RESPONSE
 | Parameter | Type | Description |
 |-----------|:-------:|:-----------------------------------------------------------:|
-| status | int | Response status code |
 | order_index | int | Order index |
 | order_status | enum | Order status |
 | order_platform | enum | Order platform |
@@ -116,7 +113,6 @@ RESPONSE
 EXAMPLE
 ```json
 {
-   "status": 200,
    "order_index": 1,
    "order_status": "Success",
    "order_platform": "Store",
@@ -152,7 +148,6 @@ EXAMPLE
 RESPONSE
 | Parameter | Type | Description |
 |-----------|:-------:|:-----------------------------------------------------------:|
-| status | int | Response status code |
 | order_index | int | Order index |
 | customer_name | string | Customer name |
 | phone_number | string | Customer phone number |
@@ -171,7 +166,6 @@ RESPONSE
 EXAMPLE
 ```json
 {
-   "status": 200,
    "order_index": 1,
    "customer_name": "Alice M",
    "phone_number": "0812348392",
