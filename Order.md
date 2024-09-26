@@ -37,7 +37,7 @@ EXAMPLE
          "order_platform": "DELIVERY",
          "is_pre_order": false,
          "total": 150,
-         "date": "16/04/2024 01:34 AM",
+         "order_date": "16/04/2024 01:34 AM",
          "order_status": "Success",
       },
       {
@@ -46,16 +46,17 @@ EXAMPLE
          "order_platform": "DELIVERY",
          "is_pre_order": false,
          "total": 150,
-         "date": "16/04/2024 01:34 AM",
+         "order_date": "16/04/2024 01:34 AM",
          "order_status": "Success",
       },
       {
          "order_id": "xafqwtafasfdaf32514asd4",
          "order_index": 3,
          "order_platform": "DELIVERY",
-         "is_pre_order": false,
+         "is_pre_order": true,
          "total": 150,
-         "date": "16/04/2024 01:34 AM",
+         "order_date": "16/04/2024 01:34 AM",
+         "pick_up_date": "16/04/2024 01:34 AM",
          "order_status": "Success",
        }
    ]
