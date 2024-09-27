@@ -111,7 +111,7 @@ RESPONSE
 | order_date | string | Order date |
 | order_time | string | Order time |
 | order_type | enum | Order type |
-| order_customer_name | string | Order’s customer name|
+| order_taken_by | string | The name of someone who takes the order |
 | order_stocks | Object[] | Stocks of a order|
 | total | double | Total price|
 | profit | double | Order profit |
@@ -128,7 +128,7 @@ EXAMPLE
    "order_date": "11/02/2024",
    "order_time": "11:00 AM"
    "order_type": "Personal",
-   "order_customer_name": "Orathai",
+   "order_taken_by": "Orathai",
    "order_stocks": [
       {
          "name": "Butter Cookies",
