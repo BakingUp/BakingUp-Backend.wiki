@@ -115,8 +115,8 @@ RESPONSE
 | order_stocks | Object[] | Stocks of a order|
 | total | double | Total price|
 | profit | double | Order profit |
-| order_node_text | string | Note data |
-| order_node_create_at | string | Note date |
+| order_note_text | string | Note data |
+| order_note_create_at | string | Note date |
 
 
 EXAMPLE
@@ -164,8 +164,8 @@ RESPONSE
 | order_stocks | Object[] | Stocks data
 | total | double | Total price |
 | profit | double | Order profit |
-| order_node_text | string | Note data |
-| order_node_create_at | string | note date |
+| order_note_text | string | Note data |
+| order_note_create_at | string | note date |
 
 EXAMPLE
 ```json
