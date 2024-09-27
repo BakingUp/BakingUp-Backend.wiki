@@ -219,7 +219,7 @@ EXAMPLE
 Add a new order 
 
 #### URL
-`POST /order/addInStoreOrder`
+`POST /order/addOrder`
 #### REQUEST BODY in-store
 
 | Parameter | Type | Description |
