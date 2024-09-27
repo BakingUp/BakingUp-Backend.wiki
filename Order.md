@@ -257,44 +257,7 @@ EXAMPLE
    "note": "this order is from Khun Jim"
 }
 ```
-#### Success
-`200` (OK)
 
-RESPONSE
-| Parameter | Type | Description |
-|-----------|:-------:|:-----------------------------------------------------------:|
-| status | int | Response status code |
-| message | string | Message that shows the result of the request |
-
-EXAMPLE
-```json
-{
-    "status": 200,
-    "message": "Successfully add an in-store order."
-}
-```
-
-#### Fail
-`400` (Bad request)
-
-RESPONSE
-| Parameter | Type | Description |
-|-----------|:-------:|:-----------------------------------------------------------:|
-| status | int | Response status code |
-| message | string | Message that shows the result of the request |
-
-EXAMPLE
-```json
-{
-    "status": 400,
-    "message": "Cannot add an in-store order."
-}
-```
-
-***
-
-#### URL
-`POST /order/addPreOrder`
 #### REQUEST BODY pre-order
 
 | Parameter | Type | Description |
@@ -350,7 +313,7 @@ EXAMPLE
 ```json
 {
     "status": 200,
-    "message": "Successfully add a pre-order order."
+    "message": "Successfully add an order."
 }
 ```
 
@@ -367,7 +330,7 @@ EXAMPLE
 ```json
 {
     "status": 400,
-    "message": "Cannot add a pre-order order."
+    "message": "Cannot add an order."
 }
 ```
 
