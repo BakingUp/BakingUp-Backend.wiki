@@ -114,7 +114,9 @@ RESPONSE
 | order_stocks | Object[] | Stocks of a order|
 | total | double | Total price|
 | profit | double | Order profit |
-| notes | Object[] | Notes data |
+| order_node_text | string | Note data |
+| order_node_create_at | string | note date |
+
 
 EXAMPLE
 ```json
@@ -134,17 +136,8 @@ EXAMPLE
    ],
    "total": 250,
    "profit": 75,
-   "notes": [
-      {
-
-         "ingredient_note": "Used 300 g for personal use",
-         "note_created_at": "29/03/2024",
-      },
-      {
-         "ingredient_note": "Used 300 g for personal use",
-         "note_created_at": "28/03/2024",
-      }
-   ]
+   "order_note_text": "Used 300 g for personal use",
+   "order_note_create_at": "11/02/2024",
 }
 ```
 
@@ -167,7 +160,8 @@ RESPONSE
 | order_stocks | Object[] | Stocks data
 | total | double | Total price |
 | profit | double | Order profit |
-| notes | Object[] | Notes data |
+| order_node_text | string | Note data |
+| order_node_create_at | string | note date |
 
 EXAMPLE
 ```json
@@ -191,17 +185,8 @@ EXAMPLE
    ],
    "total": 250,
    "profit": 75,
-   "notes": [
-      {
-
-         "ingredient_note": "Used 300 g for personal use",
-         "note_created_at": "29/03/2024",
-      },
-      {
-         "ingredient_note": "Used 300 g for personal use",
-         "note_created_at": "28/03/2024",
-      }
-   ]
+    "order_note_text": "Used 300 g for personal use",
+    "order_note_create_at": "11/02/2024",
 }
 ```
 
