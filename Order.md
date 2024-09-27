@@ -219,7 +219,7 @@ EXAMPLE
 Add a new order 
 
 #### URL
-`POST /order/addOrder`
+`POST /order/addInStoreOrder`
 #### REQUEST BODY in-store
 
 | Parameter | Type | Description |
@@ -254,10 +254,47 @@ EXAMPLE
    ],
    "total":250,
    "profit":75,
-   "note": "this order is fro Khun Jim"
+   "note": "this order is from Khun Jim"
+}
+```
+#### Success
+`200` (OK)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 200,
+    "message": "Successfully add an in-store order."
 }
 ```
 
+#### Fail
+`400` (Bad request)
+
+RESPONSE
+| Parameter | Type | Description |
+|-----------|:-------:|:-----------------------------------------------------------:|
+| status | int | Response status code |
+| message | string | Message that shows the result of the request |
+
+EXAMPLE
+```json
+{
+    "status": 400,
+    "message": "Cannot add an in-store order."
+}
+```
+
+***
+
+#### URL
+`POST /order/addPreOrder`
 #### REQUEST BODY pre-order
 
 | Parameter | Type | Description |
@@ -313,7 +350,7 @@ EXAMPLE
 ```json
 {
     "status": 200,
-    "message": "Successfully add an order."
+    "message": "Successfully add a pre-order order."
 }
 ```
 
@@ -330,7 +367,7 @@ EXAMPLE
 ```json
 {
     "status": 400,
-    "message": "Cannot add an order."
+    "message": "Cannot add a pre-order order."
 }
 ```
 
