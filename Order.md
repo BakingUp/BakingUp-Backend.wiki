@@ -109,13 +109,14 @@ RESPONSE
 | order_status | enum | Order status |
 | order_platform | enum | Order platform |
 | order_date | string | Order date |
+| order_time | string | Order time |
 | order_type | enum | Order type |
 | order_customer_name | string | Order’s customer name|
 | order_stocks | Object[] | Stocks of a order|
 | total | double | Total price|
 | profit | double | Order profit |
 | order_node_text | string | Note data |
-| order_node_create_at | string | note date |
+| order_node_create_at | string | Note date |
 
 
 EXAMPLE
@@ -125,6 +126,7 @@ EXAMPLE
    "order_status": "Success",
    "order_platform": "Store",
    "order_date": "11/02/2024",
+   "order_time": "11:00 AM"
    "order_type": "Personal",
    "order_customer_name": "Orathai",
    "order_stocks": [
@@ -152,9 +154,11 @@ RESPONSE
 | phone_number | string | Customer phone number |
 | order_status | enum | Order status |
 | order_platform | string | Order platform |
-| order_date | DateTime | Order date |
+| order_date | string | Order date |
+| order_time | string | Order time |
 | order_type | enum | Type of order |
-| pick_up_date_time | DateTime | Pick-up Date and Time |
+| pick_up_date | string | Pick-up Date |
+| pick_up_time | string | Pick-up Time |
 | pick_up_method | enum | Pick-up method
 | order_taken_by | string | The name of someone who takes the order |
 | order_stocks | Object[] | Stocks data
@@ -171,10 +175,12 @@ EXAMPLE
    "phone_number": "0812348392",
    "order_status": "In progress",
    "order_platform": "Facebook page",
-   "order_date": "16/04/2024 01:34 AM",
+   "order_date": "16/04/2024",
+   "order_time": "01:34 AM",
    "order_type": "Personal",
-   "pick_up_date_time": "16/04/2024 01:45 AM",
-   "pick_up_method": "Personal",
+   "pick_up_date": "16/04/2024",
+   "pick_up_time": "01:45 AM",
+   "pick_up_method": "IN-STORE",
    "order_taken_by": "Orathia J",
    "order_stocks": [
       {
@@ -185,8 +191,8 @@ EXAMPLE
    ],
    "total": 250,
    "profit": 75,
-    "order_note_text": "Used 300 g for personal use",
-    "order_note_create_at": "11/02/2024",
+   "order_note_text": "Used 300 g for personal use",
+   "order_note_create_at": "11/02/2024",
 }
 ```
 
