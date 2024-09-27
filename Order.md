@@ -271,7 +271,8 @@ EXAMPLE
 | pick_up_date_time | DateTime | Pick-up Date and Time |
 | pick_up_method | enum | Pick-up method
 | order_taken_by | string | The name of someone who takes the order |
-| order_stocks | Object[] | Stocks data
+| order_stocks | Object[] | Stocks data |
+| order_status | enum | Order status |
 | total | double | Total price |
 | profit | double | Order profit |
 
@@ -295,6 +296,7 @@ EXAMPLE
          "stock_price": 125
       }
    ],
+   "order_status": "Success",
    "total": 250,
    "profit": 75
 
@@ -352,6 +354,7 @@ Edit an order detail of the specified order
 | order_type | enum | Order type |
 | order_customer_name | string | Order’s customer name|
 | order_taken_by | string | The name of someone who takes the order |
+| order_status | enum | Order status |
 | order_stocks | Object[] | Stocks of a order|
 | total | double | Total price|
 | profit | double | Order profit|
