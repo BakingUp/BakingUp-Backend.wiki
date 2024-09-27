@@ -113,8 +113,6 @@ RESPONSE
 | order_type | enum | Order type |
 | order_taken_by | string | The name of someone who takes the order |
 | order_stocks | Object[] | Stocks of a order|
-| total | double | Total price|
-| profit | double | Order profit |
 | order_note_text | string | Note data |
 | order_note_create_at | string | Note date |
 
@@ -162,8 +160,6 @@ RESPONSE
 | pick_up_method | enum | Pick-up method
 | order_taken_by | string | The name of someone who takes the order |
 | order_stocks | Object[] | Stocks data
-| total | double | Total price |
-| profit | double | Order profit |
 | order_note_text | string | Note data |
 | order_note_create_at | string | note date |
 
