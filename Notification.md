@@ -2,7 +2,7 @@
 Get all notification of the user
 
 #### URL
-`GET /noti/getAllNoti`
+`GET /noti/getAllNotifications`
 #### REQUEST BODY
 
 | Parameter | Type | Description |
@@ -64,7 +64,7 @@ EXAMPLE
 Create a new notification
 
 #### URL
-`POST /noti/createNoti`
+`POST /noti/createNotification`
 #### REQUEST BODY
 
 | Parameter | Type | Description |
@@ -128,7 +128,7 @@ EXAMPLE
 Delete an existing notification
 
 #### URL
-`DELETE /noti/deleteNoti`
+`DELETE /noti/deleteNotification`
 #### REQUEST BODY
 
 | Parameter | Type | Description |
@@ -182,7 +182,7 @@ EXAMPLE
 Read a notification message
 
 #### URL
-`PUT /noti/readNoti`
+`PUT /noti/readNotification`
 #### REQUEST BODY
 
 | Parameter | Type | Description |
@@ -236,7 +236,7 @@ EXAMPLE
 Read all notification messages
 
 #### URL
-`PUT /noti/readAllNoti`
+`PUT /noti/readAllNotification`
 #### REQUEST BODY
 
 | Parameter | Type | Description |
